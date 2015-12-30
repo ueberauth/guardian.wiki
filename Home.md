@@ -1,1 +1,1 @@
-Welcome to the guardian wiki!
+- [Sample-App-and-Blog-Links](https://github.com/ueberauth/guardian/wiki/Sample-App-and-Blog-Links)
