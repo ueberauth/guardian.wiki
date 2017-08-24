@@ -7,5 +7,7 @@
 
 # Sample App
 
-- [UeberauthExample](https://github.com/ueberauth/ueberauth_example)
+- [PhoenixGuardian](https://github.com/hassox/phoenix_guardian)
   - Using ueberauth strategies but gives a good guidance at the code peek and helps with any integration questions / issues
+
+> Courtesy and Thanks to [Daniel Neighman](https://github.com/hassox)
